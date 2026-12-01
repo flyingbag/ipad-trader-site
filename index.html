@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- connect-src: the browser may send requests (and so the API keys) only to
+         this site and the Alpaca paper API. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://paper-api.alpaca.markets; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
+    <title>iPad Trader</title>
+    <meta name="theme-color" content="#111827" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Trader" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="static/icon-192.png" />
+    <link rel="apple-touch-icon" href="static/icon-180.png" />
+    <link rel="stylesheet" href="/ipad-trader-site/style-91f119a5aa2eb617.css" integrity="sha384-shBJL2hhtlauEmz+FZukYFntp9xLohrsYxsjnLj8WkETHtRkDLUm03X7UoeLOxQU"/>
+    
+    
+    
+    
+    
+<script type="module">
+import init, * as bindings from '/ipad-trader-site/ipad-trader-40ea82f81f7775fa.js';
+
+const wasm = await init({ module_or_path: '/ipad-trader-site/ipad-trader-d2523428d5d8665f_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+    <script src="register-sw.js" defer></script>
+  <link rel="modulepreload" href="/ipad-trader-site/ipad-trader-40ea82f81f7775fa.js" crossorigin="anonymous" integrity="sha384-5Vla0Z2FOb8a/dQo7XzJJ/MYHBpW+gGMVdWuUj0UC8NnShFo9C3y/24p02+WxB5x"><link rel="preload" href="/ipad-trader-site/ipad-trader-d2523428d5d8665f_bg.wasm" crossorigin="anonymous" integrity="sha384-Btwmk62jQr8CY4QiWsA8T3NLBqqjOl9gD4L+ejfePKnZlBapqc4kw0O3NWO17BbD" as="fetch" type="application/wasm"></head>
+  <body></body>
+</html>
